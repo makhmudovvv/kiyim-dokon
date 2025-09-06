@@ -1,0 +1,206 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: serif;
+}
+nav{
+    display: flex;
+
+}
+.logo{
+    margin-top: 30px;
+    margin-left: 150px;
+}
+.ul li{
+    display: flex;
+}
+.ul{
+    display: flex;
+    gap: 30px;
+    margin-left: 170px;
+    margin-top: 35px;
+}
+.inp{
+    margin-left: 300px;
+    margin-top: 30px;
+}
+.inp input{
+    width: 180px;
+    height: 25px;
+}
+
+.buy{
+    margin-top: 35px;
+    margin-left: 30px;
+    display: flex;
+    gap: 20px;
+}
+.section img{
+    width: 180px;
+}
+.section{
+    margin-top: 40px;
+    margin-left: 150px;
+    display: flex;
+}
+.section .oypon {
+    width: 900px;
+    margin-left: 30px;
+}
+
+.tod{
+    margin-top: 150px;
+    margin-left: 150px;
+    display: flex;
+}
+#clock {
+    font-size: 28px;
+    font-weight: bold;
+    margin-top: 100px;
+    margin-left: 100px;
+    color: #333;
+}
+.cards{
+    margin-top: 50px;
+    margin-left: 130px;
+}
+.cards img{
+    width: 1000px;
+}
+
+.btn button{
+    width: 200px;
+    height: 36px;
+    font-size: 15px;
+    color: white;
+    border: none;
+    margin-left: 500px;
+    background: orangered;
+}
+
+.categor{
+    margin-top: 30px;
+    margin-left: 150px;
+}
+
+.camera img{
+    width: 900px;
+    margin-top: 30px;
+    margin-left: 150px;
+}
+.kurt{
+    margin-top: 50px;
+    margin-left: 150px;
+}
+.kurt img{
+    width: 1000px;
+
+}
+.jbl{
+    margin-top: 50px;
+    margin-left: 150px;
+}
+.jbl img{
+    width: 1000px;
+}
+.kop{
+    margin-top: 50px;
+    margin-left: 150px;
+}
+.kop img{
+    width: 1000px;
+}
+.play{
+    margin-left: 150px;
+    margin-top: 50px;
+}
+.play img{
+    width: 1000px;
+}
+.ulll{
+    margin-top: 30px;
+    margin-left: 300px;
+}
+.ulll img{
+    width: 700px;
+}
+footer{
+    margin-top: 100px;
+}
+footer img{
+    width: 100%;
+}
+
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .logo {
+        margin: 20px 0;
+    }
+
+    .ul {
+        flex-direction: column;
+        gap: 10px;
+        margin: 10px 0;
+    }
+
+    .inp {
+        margin: 15px 0;
+    }
+
+    .inp input {
+        width: 90%;
+        max-width: 300px;
+    }
+
+    .buy {
+        margin: 15px 0;
+    }
+
+    .section {
+        flex-direction: column;
+        align-items: center;
+        margin-left: 0;
+    }
+
+    .section img,
+    .section .oypon {
+        width: 90%;
+        margin: 10px 0;
+    }
+
+    .tod {
+        flex-direction: column;
+        margin: 20px auto;
+        align-items: center;
+        text-align: center;
+    }
+
+    #clock {
+        margin: 20px 0 0 0;
+    }
+
+    .cards img,
+    .camera img,
+    .kurt img,
+    .jbl img,
+    .kop img,
+    .play img,
+    .ulll img {
+        width: 95%;
+        margin-left: 0;
+    }
+
+    .btn button {
+        margin: 20px auto;
+        display: block;
+    }
+
+    footer img {
+        width: 100%;
+    }
+}
